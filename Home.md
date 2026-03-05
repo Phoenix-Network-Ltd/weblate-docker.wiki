@@ -12,7 +12,7 @@ We have a dedicated channel in our Discord to help with Translations, to get acc
 
 ## Projects
 ### [Accounts](https://translate.phoenixnetwork.net/projects/accounts/)
-This is currently our only project, which contains everything you can see on https://auth.phoenixnetwork.net/.  
+This is currently our only project, which contains everything you can see on https://accounts.phoenixnetwork.net/.  
 This includes registering, logging in, changing your Phoenix Account settings and more!
 
 ## Translating
